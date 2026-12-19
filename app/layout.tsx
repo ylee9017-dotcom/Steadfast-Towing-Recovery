@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   title: `${siteConfig.businessName} | 24/7 Towing & Roadside Assistance`,
   description: `24/7 towing and roadside assistance in ${siteConfig.mainCity}. Contact dispatch or request roadside help online.`,
   twitter: { card: "summary_large_image" },
-  icons: { icon: [{ url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" }, { url: "/icon-512.png", sizes: "512x512", type: "image/png" }], shortcut: "/favicon-32x32.png", apple: "/apple-touch-icon.png" },
+  icons: { icon: [{ url: "/icon.svg", type: "image/svg+xml" }], shortcut: "/icon.svg" },
 };
 
 export const viewport: Viewport = {
