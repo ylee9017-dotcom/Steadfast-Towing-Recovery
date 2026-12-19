@@ -23,7 +23,7 @@ export const serviceNavigation = [
 ] as const;
 
 export const locationNavigation = [
-  { label: "[CITY, STATE]", href: "/towing-city-1/" },
-  { label: "[CITY 2]", href: "/towing-city-2/" },
-  { label: "[CITY 3]", href: "/towing-city-3/" },
+  { label: "Example City, XX", href: "/towing-city-1/" },
+  { label: "Sampletown", href: "/towing-city-2/" },
+  { label: "Testville", href: "/towing-city-3/" },
 ] as const;

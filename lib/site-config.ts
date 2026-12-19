@@ -1,32 +1,30 @@
 /**
- * Replace every bracketed value with verified business information before launch.
- * Do not publish placeholder credentials, response times, reviews, or contact details.
+ * Clearly-marked sample/demo business information for preview purposes.
+ * Replace with verified live business details before public launch.
  */
 export const siteConfig = {
-  businessName: "[BUSINESS NAME]",
-  phone: "[PHONE]",
-  mainCity: "[CITY, STATE]",
-  nearbyCities: ["[CITY 2]", "[CITY 3]", "[CITY 4]"],
-  address: "Service-area business",
-  yearsInBusiness: "[X]",
-  licensedAndInsured: "[yes/no]",
-  averageResponseTime: "[XX minutes]",
+  businessName: "Demo Towing & Recovery",
+  phone: "(123) 456-7890",
+  mainCity: "Example City, XX",
+  nearbyCities: ["Sampletown", "Testville", "Fakeburg"],
+  address: "1234 Example Street, Suite 100, Example City, XX 00000",
+  yearsInBusiness: "12",
+  licensedAndInsured: "Yes",
+  averageResponseTime: "25 min",
   hours: "24/7",
-  websiteUrl: "[CANONICAL WEBSITE URL]",
+  websiteUrl: "https://example.com",
   logoPath: "/brand/logo.svg",
-  geo: { latitude: "", longitude: "" },
-  googleReviewUrl: "[GOOGLE REVIEW LINK]",
+  geo: { latitude: "37.7749", longitude: "-122.4194" },
+  googleReviewUrl: "https://example.com/reviews",
   socialLinks: {
-    facebook: "[FACEBOOK URL]",
-    instagram: "[INSTAGRAM URL]",
-    linkedin: "[LINKEDIN URL]",
+    facebook: "https://example.com/facebook",
+    instagram: "https://example.com/instagram",
+    linkedin: "https://example.com/linkedin",
   },
-  paymentMethods: "[CONFIRM ACCEPTED PAYMENT METHODS]",
+  paymentMethods: "Cash, Visa, Mastercard, Debit (Demo)",
 } as const;
 
-export const displayAddress = siteConfig.address === "Service-area business"
-  ? `Service-area business · ${siteConfig.mainCity}`
-  : siteConfig.address;
+export const displayAddress = siteConfig.address;
 
 export const phoneDigits = siteConfig.phone.replace(/[^\d+]/g, "");
 export const phoneHref = /^\+?\d{7,15}$/.test(phoneDigits) ? `tel:${phoneDigits}` : "/contact/";

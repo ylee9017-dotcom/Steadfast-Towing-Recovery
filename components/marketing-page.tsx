@@ -254,13 +254,9 @@ function Hero({ data }: { data: MarketingPageData }) {
 
 
 function HeroImagePreload({ data }: { data: MarketingPageData }) {
-  const mobile = data.hero.filename.replace("-hero.webp", "-hero-mobile.webp");
-  const desktop = data.hero.filename.replace(".webp", "-1280.webp");
+  void data;
   return (
-    <>
-      <link rel="preload" as="image" href={`/images/${mobile}`} media="(max-width: 760px)" fetchPriority="high" />
-      <link rel="preload" as="image" href={`/images/${desktop}`} media="(min-width: 761px)" fetchPriority="high" />
-    </>
+    <link rel="preload" as="image" href="/images/photos/hero-tow-night.jpg" fetchPriority="high" />
   );
 }
 
@@ -335,11 +331,16 @@ function AreaSection({ data }: { data: MarketingPageData }) {
 }
 
 function ReviewsSection({ data }: { data: MarketingPageData }) {
+  const sampleReviews = [
+    { quote: "Sample review text: called (123) 456-7890 in Example City and the demo flatbed driver arrived right on time.", author: "John Doe · Demo Customer · Example City, XX" },
+    { quote: "Sample review text: quick jump start in Sampletown. Clear sample quote and friendly roadside service.", author: "Jane Sample · Demo Review · Sampletown" },
+    { quote: "Sample review text: motorcycle strapped safely onto the flatbed in Testville for a test preview tow.", author: "Alex Test · Demo Feedback · Testville" },
+  ];
   return (
     <section className="content-section content-section--ice">
-      <div className="shell"><p className="eyebrow">CUSTOMER FEEDBACK</p><h2>Read verified experiences before adding testimonials.</h2><p className="section-intro">{data.reviewsIntro}</p>
-        <div className="review-placeholder-grid">{["[REAL REVIEW HERE]", "[REAL REVIEW HERE]", "[REAL REVIEW HERE]"].map((review, index) => <article className="review-placeholder" key={index}><div aria-hidden="true" className="review-placeholder__stars">REVIEW SLOT</div><p>{review}</p><small>[CUSTOMER NAME] · [SOURCE / DATE]</small></article>)}</div>
-        <p className="fine-print">These are publishing placeholders, not customer statements. Replace each card with an authentic review used with permission and link to the original platform.</p>
+      <div className="shell"><p className="eyebrow">CUSTOMER FEEDBACK (SAMPLE DEMO DATA)</p><h2>Sample customer experiences.</h2><p className="section-intro">{data.reviewsIntro}</p>
+        <div className="review-placeholder-grid">{sampleReviews.map((review) => <article className="review-placeholder" key={review.author}><div aria-hidden="true" className="review-placeholder__stars">★★★★★</div><p>&ldquo;{review.quote}&rdquo;</p><small>{review.author}</small></article>)}</div>
+        <p className="fine-print">These are clearly labeled sample demo reviews created for preview purposes. Replace with verified customer reviews before launch.</p>
       </div>
     </section>
   );
@@ -379,15 +380,25 @@ function MapEmbedPlaceholder({ data }: { data: MarketingPageData }) {
   return (
     <section className="content-section content-section--white map-embed-section">
       <div className="shell">
-        <p className="eyebrow">MAP &amp; COVERAGE REFERENCE</p>
-        <h2>View the verified service area map.</h2>
-        <p className="section-intro">This map panel is a production placeholder. Add the business-approved Google Maps or Business Profile embed after the service territory, map pins and public business details have been checked. Do not publish an invented radius or unverified coverage boundary.</p>
-        <div className="map-embed-placeholder" role="img" aria-label="Map embed placeholder awaiting verified map and service-area boundaries">
+        <p className="eyebrow">MAP &amp; COVERAGE REFERENCE (DEMO)</p>
+        <h2>Sample dispatch headquarters &amp; service area.</h2>
+        <p className="section-intro">Previewing demo coverage around {siteConfig.mainCity}, {siteConfig.nearbyCities.join(", ")}. Call {siteConfig.phone} to test the sample dispatch line.</p>
+        <div className="map-embed-placeholder" role="region" aria-label="Sample service area map card for Example City">
+          <img
+            src="/images/photos/dispatch-center-crew.jpg"
+            alt="Sample 24/7 towing dispatch center monitoring city coverage maps"
+            referrerPolicy="no-referrer"
+            style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", opacity: 0.42 }}
+          />
           <div className="map-embed-placeholder__grid" aria-hidden="true"><i /><i /><i /><i /><i /><i /></div>
           <div className="map-embed-placeholder__pin" aria-hidden="true">⌖</div>
-          <div className="map-embed-placeholder__copy"><strong>VERIFIED MAP EMBED GOES HERE</strong><span>[ADD APPROVED GOOGLE MAPS / BUSINESS PROFILE EMBED]</span></div>
+          <div className="map-embed-placeholder__copy">
+            <strong>{siteConfig.businessName.toUpperCase()} — DEMO MAP</strong>
+            <span>{siteConfig.address}</span>
+            <span>Dispatch: {siteConfig.phone} · Covering {siteConfig.mainCity}, {siteConfig.nearbyCities.join(", ")}</span>
+          </div>
         </div>
-        <p className="fine-print">Before publishing: confirm the correct business listing, public address or service-area setting, map zoom, city pins and boundary data. Do not expose a private residential address.</p>
+        <p className="fine-print">Sample address and coverage data shown for preview purposes only.</p>
       </div>
     </section>
   );
