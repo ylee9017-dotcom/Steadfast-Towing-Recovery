@@ -1,0 +1,1 @@
+Place final self-hosted WebP/JPG assets in this directory using the exact filenames in `images-manifest.csv`. Generate the listed responsive hero renditions and mobile crops. Do not use hotlinked third-party image URLs.

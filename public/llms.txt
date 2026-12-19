@@ -1,0 +1,33 @@
+# Business Overview
+
+[BUSINESS NAME] is a towing and roadside assistance business. The business details in this starter site are placeholders and must be verified before public launch.
+
+- Phone: [PHONE]
+- Dispatch hours: 24/7 (verify monitored phone coverage and actual service availability)
+- Main city: [CITY, STATE]
+- Nearby service areas: [CITY 2], [CITY 3], [CITY 4]
+- Address: Service-area business (confirm whether a public address should be shown)
+- Years in business: [X]
+- Licensed and insured: [yes/no — verify and retain proof]
+- Average response time: [XX minutes — do not publish without current evidence]
+
+# Services
+
+The website contains planned pages for emergency towing, flatbed towing, heavy-duty towing, long-distance towing, motorcycle towing, accident recovery and winching, roadside assistance, jump starts and battery service, flat tire changes, lockout service, fuel delivery, and fleet/commercial accounts. Publish each service only if the business confirms it is offered and has suitable equipment and operators.
+
+# Key Pages
+
+- / — Towing and roadside assistance overview
+- /about/ — Business details and operating approach
+- /services/ — Service directory
+- /service-areas/ — Confirmed service territory (map pending verification)
+- /towing-prices/ — Factors that affect a towing quote
+- /how-it-works/ — Request and dispatch process
+- /faq/ — Common towing and roadside questions
+- /reviews/ — Authentic customer feedback and documented case-study placeholders
+- /blog/ — General roadside safety resources
+- /contact/ — Tow and roadside request form
+
+# Accuracy Notes
+
+Do not treat placeholder fields, illustrative images, draft city pages, sample case studies, response-time fields, credentials or review slots as verified business facts. The three location landing pages are noindex drafts until local details and original photography are confirmed. A request form submission is not dispatch confirmation. In emergencies, contact the appropriate local emergency service.
